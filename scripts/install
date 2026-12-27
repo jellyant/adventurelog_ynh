@@ -135,8 +135,8 @@ popd
 ynh_safe_rm "$install_dir"/.cache
 ynh_safe_rm "$install_dir"/.vscode
 ynh_safe_rm "$install_dir"/.github
-ynh_safe_rm "$install_dir"/.devcontainer
-ynh_safe_rm "$install_dir"/.local
+# ynh_safe_rm "$install_dir"/.devcontainer
+# ynh_safe_rm "$install_dir"/.local
 
 chown -R "$app":www-data "$install_dir"
 #=================================================
