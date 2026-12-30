@@ -33,9 +33,11 @@ ynh_restore "/etc/nginx/conf.d/$domain.d/$app.conf"
 
 ynh_restore "/etc/systemd/system/$app-backend.service"
 ynh_restore "/etc/systemd/system/$app-frontend.service"
+ynh_restore "/etc/systemd/system/$app-worker.service"
 
 systemctl enable "$app-backend.service" --quiet
 systemctl enable "$app-frontend.service" --quiet
+systemctl enable "$app-worker.service" --quiet
 
 yunohost service add "${app}-backend" --description="AdventureLog backend service" --log="/var/log/$app/$app-backend.log"
 yunohost service add "${app}-frontend" --description="AdventureLog frontend service" --log="/var/log/$app/$app-frontend.log"

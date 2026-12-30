@@ -28,6 +28,7 @@ fi
 
 ynh_config_remove_systemd "${app}-backend"
 ynh_config_remove_systemd "${app}-frontend"
+ynh_config_remove_systemd "${app}-worker"
 
 ynh_config_remove_nginx
 
